@@ -1,0 +1,80 @@
+import java.util.Scanner;
+
+public class JogoDados {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Quantidade de dados: ");
+        String entrada = sc.nextLine();
+
+        int quantidade;
+
+        if (entrada.isEmpty()) {
+            quantidade = 1;
+        } else {
+            quantidade = Integer.parseInt(entrada);
+        }
+
+        for (int i = 1; i <= quantidade; i++) {
+
+            int valor = (int) (Math.random() * 6) + 1;
+
+            System.out.println("\nDado " + i + " = " + valor);
+
+            switch (valor) {
+
+                case 1:
+                    System.out.println("┌─────┐");
+                    System.out.println("│     │");
+                    System.out.println("│  ●  │");
+                    System.out.println("│     │");
+                    System.out.println("└─────┘");
+                    break;
+
+                case 2:
+                    System.out.println("┌─────┐");
+                    System.out.println("│●    │");
+                    System.out.println("│     │");
+                    System.out.println("│    ●│");
+                    System.out.println("└─────┘");
+                    break;
+
+                case 3:
+                    System.out.println("┌─────┐");
+                    System.out.println("│●    │");
+                    System.out.println("│  ●  │");
+                    System.out.println("│    ●│");
+                    System.out.println("└─────┘");
+                    break;
+
+                case 4:
+                    System.out.println("┌─────┐");
+                    System.out.println("│●   ●│");
+                    System.out.println("│     │");
+                    System.out.println("│●   ●│");
+                    System.out.println("└─────┘");
+                    break;
+
+                case 5:
+                    System.out.println("┌─────┐");
+                    System.out.println("│●   ●│");
+                    System.out.println("│  ●  │");
+                    System.out.println("│●   ●│");
+                    System.out.println("└─────┘");
+                    break;
+
+                case 6:
+                    System.out.println("┌─────┐");
+                    System.out.println("│●   ●│");
+                    System.out.println("│●   ●│");
+                    System.out.println("│●   ●│");
+                    System.out.println("└─────┘");
+                    break;
+            }
+        }
+
+        sc.close();
+    }
+}
